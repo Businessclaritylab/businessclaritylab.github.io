@@ -37,29 +37,117 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     /* ==========================================
-       2. SILO FILTER PILLS (ARTICLES LIBRARY)
+       2. SILO FILTER PILLS + LIVE KEYWORD SEARCH
     ========================================== */
     const filterButtons = document.querySelectorAll("[data-filter]");
     const filterableCards = document.querySelectorAll("[data-silo]");
+    const searchInput = document.getElementById("library-search");
+    const searchClear = document.getElementById("library-search-clear");
+    const searchStatus = document.getElementById("library-search-status");
+    const emptyState = document.getElementById("library-empty-state");
+    const resetBtn = document.getElementById("library-reset-btn");
 
-    if (filterButtons.length && filterableCards.length) {
+    if (filterableCards.length) {
+        let activeFilter = "all";
+        let searchQuery = "";
+
+        const applyArchiveFilters = () => {
+            const normalizedQuery = searchQuery.trim().toLowerCase();
+            let visibleCount = 0;
+
+            filterableCards.forEach(card => {
+                const silos = (card.getAttribute("data-silo") || "").split(" ");
+                const matchesSilo = activeFilter === "all" || silos.includes(activeFilter);
+
+                const searchableText = (
+                    (card.textContent || "") + " " +
+                    (card.getAttribute("data-keywords") || "")
+                ).toLowerCase();
+
+                const matchesQuery = !normalizedQuery || searchableText.includes(normalizedQuery);
+                const isMatch = matchesSilo && matchesQuery;
+
+                card.style.display = isMatch ? "" : "none";
+                if (isMatch) {
+                    card.classList.add("visible");
+                    visibleCount++;
+                }
+            });
+
+            if (searchClear) {
+                searchClear.classList.toggle("visible", normalizedQuery.length > 0);
+            }
+
+            if (searchStatus) {
+                if (!normalizedQuery && activeFilter === "all") {
+                    searchStatus.textContent = "Showing all " + visibleCount + " reports";
+                } else {
+                    const label = visibleCount === 1 ? "matching report" : "matching reports";
+                    searchStatus.textContent = "Showing " + visibleCount + " " + label;
+                }
+            }
+
+            if (emptyState) {
+                emptyState.classList.toggle("visible", visibleCount === 0);
+            }
+        };
+
         filterButtons.forEach(btn => {
             btn.addEventListener("click", () => {
-                const target = btn.getAttribute("data-filter");
+                activeFilter = btn.getAttribute("data-filter") || "all";
 
-                filterButtons.forEach(b => b.classList.remove("active"));
-                btn.classList.add("active");
-
-                filterableCards.forEach(card => {
-                    const silos = (card.getAttribute("data-silo") || "").split(" ");
-                    const match = target === "all" || silos.includes(target);
-                    card.style.display = match ? "" : "none";
-                    if (match) {
-                        card.classList.add("visible");
-                    }
+                filterButtons.forEach(b => {
+                    const isActive = b === btn;
+                    b.classList.toggle("active", isActive);
+                    b.setAttribute("aria-pressed", String(isActive));
                 });
+
+                applyArchiveFilters();
             });
         });
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => {
+                searchQuery = searchInput.value;
+                applyArchiveFilters();
+            });
+        }
+
+        if (searchClear) {
+            searchClear.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                searchQuery = "";
+                applyArchiveFilters();
+            });
+        }
+
+        if (resetBtn) {
+            resetBtn.addEventListener("click", () => {
+                activeFilter = "all";
+                searchQuery = "";
+                if (searchInput) {
+                    searchInput.value = "";
+                }
+                filterButtons.forEach(b => {
+                    const isAll = b.getAttribute("data-filter") === "all";
+                    b.classList.toggle("active", isAll);
+                    b.setAttribute("aria-pressed", String(isAll));
+                });
+                applyArchiveFilters();
+            });
+        }
+
+        // Support optional ?q= query string deep links
+        const urlParams = new URLSearchParams(window.location.search);
+        const initialQuery = urlParams.get("q");
+        if (initialQuery && searchInput) {
+            searchInput.value = initialQuery;
+            searchQuery = initialQuery;
+            applyArchiveFilters();
+        }
     }
 
     /* ==========================================
@@ -104,7 +192,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     revealTargets.forEach(el => observer.observe(el));
 
-    // Immediate sweep + mobile scroll/orientation safety fallback
     revealVisibleInViewport();
     window.addEventListener("scroll", revealVisibleInViewport, { passive: true });
     window.addEventListener("resize", revealVisibleInViewport, { passive: true });
