@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research Library & Software Audits | Business Lens Lab</title>
-    <meta name="description" content="Explore 33 independent lab reports, software reviews, and head-to-head comparison blueprints from Business Lens Lab across CRM, AI, E-commerce, Marketing, Logistics, and Legal Tech.">
+    <title>Research Library &amp; Software Audits | Business Lens Lab</title>
+    <meta name="description" content="Search and filter all 33 independent guides, software audits, and comparison blueprints from Business Lens Lab across CRM, AI, E-commerce, Marketing, Logistics, and Legal Tech.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="author" content="Business Lens Lab">
     <meta name="theme-color" content="#02353C">
@@ -24,15 +24,93 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Business Lens Lab">
-    <meta property="og:title" content="Research Library & Software Audits | Business Lens Lab">
-    <meta property="og:description" content="Explore 33 independent lab reports, head-to-head blueprints, and jargon-free software guides before you invest.">
+    <meta property="og:title" content="Research Library &amp; Software Audits | Business Lens Lab">
+    <meta property="og:description" content="Search and filter 33 independent lab reports, comparison blueprints, and plain-English software guides before you invest.">
     <meta property="og:url" content="https://businesslenslab.com/articles.html">
     <meta property="og:image" content="https://businesslenslab.com/images/business-lens-lab-logo.png">
+    <meta property="og:image:alt" content="Business Lens Lab brand logo">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Research Library & Software Audits | Business Lens Lab">
-    <meta name="twitter:description" content="Explore 33 independent lab reports, head-to-head blueprints, and jargon-free software guides before you invest.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Research Library &amp; Software Audits | Business Lens Lab">
+    <meta name="twitter:description" content="Search and filter 33 independent lab reports, comparison blueprints, and plain-English software guides before you invest.">
     <meta name="twitter:image" content="https://businesslenslab.com/images/business-lens-lab-logo.png">
+    <meta name="twitter:image:alt" content="Business Lens Lab brand logo">
+
+    <style>
+        .library-search-box {
+            max-width: 680px;
+            margin: 0 auto 24px;
+            text-align: left;
+        }
+        .library-search-label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .library-search-input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .library-search-input {
+            width: 100%;
+            padding: 14px 44px 14px 18px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sharp);
+            background: #ffffff;
+            color: var(--text);
+            font-family: inherit;
+            font-size: 1rem;
+            box-shadow: var(--shadow);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .library-search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(63, 208, 201, 0.22);
+        }
+        .library-search-clear {
+            position: absolute;
+            right: 12px;
+            background: transparent;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            padding: 4px 8px;
+            display: none;
+        }
+        .library-search-clear.visible {
+            display: inline-block;
+        }
+        .library-search-status {
+            text-align: center;
+            font-size: 0.88rem;
+            color: var(--text-light);
+            margin-bottom: 22px;
+            font-weight: 600;
+        }
+        .library-empty-state {
+            display: none;
+            max-width: 580px;
+            margin: 30px auto 10px;
+            padding: 36px 28px;
+            text-align: center;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--secondary);
+            border-radius: var(--radius-sharp);
+            box-shadow: var(--shadow);
+        }
+        .library-empty-state.visible {
+            display: block;
+        }
+    </style>
 
     <script type="application/ld+json">
     {
@@ -40,9 +118,16 @@
       "@graph": [
         {
           "@type": "CollectionPage",
+          "@id": "https://businesslenslab.com/articles.html#collection",
+          "inLanguage": "en",
           "name": "Business Lens Lab Research Library",
           "url": "https://businesslenslab.com/articles.html",
-          "description": "Complete archive of foundational software guides, independent SaaS lab reports, and head-to-head architectural comparison blueprints."
+          "description": "Complete archive of 6 foundational software guides, 22 standalone SaaS audits, and 5 comparison blueprints.",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Business Lens Lab",
+            "url": "https://businesslenslab.com/"
+          }
         },
         {
           "@type": "BreadcrumbList",
@@ -95,9 +180,9 @@
     <div class="container">
         <span class="section-label">RESEARCH LIBRARY</span>
         <h1>Understand it <span>before you invest.</span></h1>
-        <p>Every Business Lens Lab investigation in one place. Start with our six foundational system guides, or jump straight into our 27 software audits and head-to-head benchmarks.</p>
+        <p>Every Business Lens Lab investigation in one place. Start with our six foundational system guides, or search and filter all 27 software audits and comparison blueprints below.</p>
         <div class="hero-buttons" style="justify-content:center;">
-            <a href="#complete-archive" class="btn btn-primary">Browse 27 Software Audits ↓</a>
+            <a href="#complete-archive" class="btn btn-primary">Search &amp; Browse 27 Software Audits ↓</a>
             <a href="#foundations" class="btn btn-secondary">Start With Foundations</a>
         </div>
     </div>
@@ -109,7 +194,7 @@
         <div class="section-header">
             <span class="section-label">01 • FOUNDATIONAL GUIDES</span>
             <h2>Start With the Core Systems</h2>
-            <p>New to a category? These six first-principles investigations explain what the software category actually does before you compare vendors.</p>
+            <p>New to a category? These six first-principles guides explain what the software category does before you compare vendors.</p>
         </div>
 
         <div class="category-grid stagger">
@@ -121,23 +206,23 @@
             </article>
 
             <article id="marketing-lab" class="arch-panel">
-                <span class="step-number">MARKETING & GROWTH</span>
+                <span class="step-number">MARKETING &amp; GROWTH</span>
                 <h3>What is Marketing Automation?</h3>
                 <p>Combining social awareness, email follow-ups, and conversion funnels into one automated trust engine.</p>
                 <a href="/articles/marketing-sales-growth/what-is-marketing-automation.html">Read Lab Report →</a>
             </article>
 
             <article id="ai-lab" class="arch-panel">
-                <span class="step-number">AI & AUTOMATION</span>
+                <span class="step-number">AI &amp; AUTOMATION</span>
                 <h3>What is an AI Agent?</h3>
-                <p>Separating chatbot hype from autonomous digital workers capable of executing multi-step business tasks.</p>
+                <p>Separating passive chatbots from goal-driven workflows and supervised autonomous workers.</p>
                 <a href="/articles/ai-productivity/what-is-an-ai-agent.html">Read Lab Report →</a>
             </article>
 
             <article id="logistics-lab" class="arch-panel">
-                <span class="step-number">LOGISTICS & TRANSPORT</span>
+                <span class="step-number">LOGISTICS &amp; TRANSPORT</span>
                 <h3>What is TMS?</h3>
-                <p>How Transport Management Systems clear daily dispatch fog and eliminate empty fleet mileage.</p>
+                <p>How Transport Management Systems clear daily dispatch fog and cut empty fleet mileage.</p>
                 <a href="/articles/logistics-transport/what-is-tms.html">Read Lab Report →</a>
             </article>
 
@@ -163,295 +248,317 @@
     <div class="container">
         <div class="section-header reveal">
             <span class="section-label">02 • FULL LABORATORY ARCHIVE</span>
-            <h2>Software Audits & Master Blueprints</h2>
-            <p>Filter by business discipline to inspect our live dashboard tests, 3-year cost audits, and side-by-side comparisons.</p>
+            <h2>Software Audits &amp; Master Blueprints</h2>
+            <p>Search by software name or topic, or filter by business discipline to inspect our documented interface audits and 3-year cost breakdowns.</p>
+        </div>
+
+        <div class="library-search-box">
+            <label for="library-search" class="library-search-label">Search Reports &amp; Software</label>
+            <div class="library-search-input-wrap">
+                <input
+                    type="search"
+                    id="library-search"
+                    class="library-search-input"
+                    placeholder="Type a system, category, or topic (e.g. HubSpot, Shopify, CRM, accounting, SMS, AI)..."
+                    autocomplete="off"
+                >
+                <button type="button" id="library-search-clear" class="library-search-clear" aria-label="Clear search">×</button>
+            </div>
         </div>
 
         <div class="filter-pills" role="group" aria-label="Filter Lab Reports by Silo">
-            <button type="button" class="filter-pill active" data-filter="all">All Reports (27)</button>
-            <button type="button" class="filter-pill" data-filter="blueprints">Master Blueprints (5)</button>
-            <button type="button" class="filter-pill" data-filter="operations">Operations (5)</button>
-            <button type="button" class="filter-pill" data-filter="marketing">Marketing & Growth (9)</button>
-            <button type="button" class="filter-pill" data-filter="ai">AI & Automation (5)</button>
-            <button type="button" class="filter-pill" data-filter="ecommerce">E-commerce (6)</button>
-            <button type="button" class="filter-pill" data-filter="logistics-legal">Logistics & Legal (2)</button>
+            <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Reports (27)</button>
+            <button type="button" class="filter-pill" data-filter="blueprints" aria-pressed="false">Master Blueprints (5)</button>
+            <button type="button" class="filter-pill" data-filter="operations" aria-pressed="false">Operations (5)</button>
+            <button type="button" class="filter-pill" data-filter="marketing" aria-pressed="false">Marketing &amp; Growth (9)</button>
+            <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">AI &amp; Automation (5)</button>
+            <button type="button" class="filter-pill" data-filter="ecommerce" aria-pressed="false">E-commerce (6)</button>
+            <button type="button" class="filter-pill" data-filter="logistics-legal" aria-pressed="false">Logistics &amp; Legal (2)</button>
+        </div>
+
+        <p id="library-search-status" class="library-search-status" aria-live="polite">Showing all 27 reports</p>
+
+        <div id="library-empty-state" class="library-empty-state">
+            <h3 style="color: var(--primary); margin-bottom: 10px;">No matching audits found</h3>
+            <p style="color: var(--text-light); margin-bottom: 20px;">Try searching another software name (such as HubSpot, Shopify, Xero, or GoHighLevel) or reset your category filter.</p>
+            <button type="button" id="library-reset-btn" class="btn btn-primary">Reset Search &amp; Filters</button>
         </div>
 
         <div class="article-grid stagger">
 
             <!-- MASTER COMPARISON BLUEPRINTS -->
-            <article class="card article-card" data-silo="blueprints ecommerce">
+            <article class="card article-card" data-silo="blueprints ecommerce" data-keywords="ecommerce comparison blueprint shopify woocommerce bigcommerce squarespace magento adobe commerce south africa gateway">
                 <span class="article-category">MASTER BLUEPRINT • E-COMMERCE</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-ecommerce-platforms-comparison-logos.webp" alt="E-commerce Platforms Comparison" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-ecommerce-platforms-comparison-logos.webp" alt="E-commerce Platforms Comparison" width="46" height="28" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Master Platform Selection Blueprint</h3>
                 </div>
-                <p>5-platform architectural benchmark: Shopify vs WooCommerce vs BigCommerce vs Squarespace vs Magento.</p>
+                <p>5-platform benchmark: Shopify vs WooCommerce vs BigCommerce vs Squarespace vs Magento across 3-year costs and fees.</p>
                 <a href="/articles/ecommerce/platform-selection-guide.html">Read Master Blueprint →</a>
             </article>
 
-            <article class="card article-card" data-silo="blueprints ai">
+            <article class="card article-card" data-silo="blueprints ai" data-keywords="ai agents comparison autogpt devin cognition coding horizontal vertical autonomous">
                 <span class="article-category">MASTER BLUEPRINT • AI AGENTS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-autogpt-vs-devin-comparison-logo.webp" alt="AutoGPT vs Devin Comparison" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-autogpt-vs-devin-comparison-logo.webp" alt="AutoGPT vs Devin Comparison" width="46" height="25" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Autonomous Agent Blueprint: AutoGPT vs Devin</h3>
                 </div>
-                <p>Horizontal open-web intelligence agents pitted directly against autonomous AI software engineering.</p>
+                <p>Horizontal open-web agents (agpt.co) pitted against Devin's sandboxed AI software engineering.</p>
                 <a href="/articles/ai-productivity/ai-agents-comparison-blueprint.html">Read Master Blueprint →</a>
             </article>
 
-            <article class="card article-card" data-silo="blueprints marketing">
+            <article class="card article-card" data-silo="blueprints marketing" data-keywords="social media comparison buffer hootsuite scheduling listening sentiment pricing">
                 <span class="article-category">MASTER BLUEPRINT • SOCIAL</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-buffer-vs-hootsuite-comparison-logo.webp" alt="Buffer vs Hootsuite Comparison" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-buffer-vs-hootsuite-comparison-logo.webp" alt="Buffer vs Hootsuite Comparison" width="46" height="25" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Social Command Blueprint: Buffer vs Hootsuite</h3>
                 </div>
-                <p>Dissecting calm queue publishing versus enterprise listening radars and the 16x three-year cost gap.</p>
+                <p>Dissecting calm queue publishing versus enterprise listening radars and the three-year cost divergence.</p>
                 <a href="/articles/marketing-sales-growth/social-command-blueprint.html">Read Master Blueprint →</a>
             </article>
 
-            <article class="card article-card" data-silo="blueprints marketing">
+            <article class="card article-card" data-silo="blueprints marketing" data-keywords="email marketing comparison mailerlite brevo sendinblue smtp sms newsletter">
                 <span class="article-category">MASTER BLUEPRINT • EMAIL</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-mailerlite-vs-brevo-comparison-logo.webp" alt="MailerLite vs Brevo Comparison" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-mailerlite-vs-brevo-comparison-logo.webp" alt="MailerLite vs Brevo Comparison" width="46" height="25" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Email Engine Blueprint: MailerLite vs Brevo</h3>
                 </div>
                 <p>Subscriber-list relationship architecture compared against volume-based SMS and transactional SMTP relays.</p>
                 <a href="/articles/marketing-sales-growth/email-engine-blueprint.html">Read Master Blueprint →</a>
             </article>
 
-            <article class="card article-card" data-silo="blueprints marketing">
+            <article class="card article-card" data-silo="blueprints marketing" data-keywords="funnels crm comparison gohighlevel highlevel clickfunnels sms upsells conversion">
                 <span class="article-category">MASTER BLUEPRINT • CONVERSION</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-gohighlevel-vs-clickfunnels-comparison-logo.webp" alt="GoHighLevel vs ClickFunnels Comparison" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-gohighlevel-vs-clickfunnels-comparison-logo.webp" alt="GoHighLevel vs ClickFunnels Comparison" width="46" height="25" style="width: 46px; height: auto; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Conversion Engine Blueprint: GoHighLevel vs ClickFunnels</h3>
                 </div>
-                <p>All-in-one CRM consolidation versus direct-response checkout funnels and upsell psychology.</p>
+                <p>All-in-one CRM and SMS operations compared against direct-response checkout funnels and upsells.</p>
                 <a href="/articles/marketing-sales-growth/conversion-engine-blueprint.html">Read Master Blueprint →</a>
             </article>
 
             <!-- BUSINESS OPERATIONS -->
-            <article class="card article-card" data-silo="operations">
+            <article class="card article-card" data-silo="operations" data-keywords="hubspot crm sales free plan 1000 contacts breeze ai credits dryft">
                 <span class="article-category">OPERATIONS • CRM</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-hubspot-logo.webp" alt="HubSpot CRM Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-hubspot-logo.webp" alt="HubSpot CRM Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">HubSpot CRM: The Customer Memory Engine</h3>
                 </div>
-                <p>Smart CRM architecture, Breeze AI data agents, and the 1-million-contact lifetime free tier audited.</p>
+                <p>Smart CRM architecture, Breeze AI credits, onboarding fees, and the 1,000-contact, 2-user free plan audited.</p>
                 <a href="/articles/business-operations/hubspot-crm-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="operations">
+            <article class="card article-card" data-silo="operations" data-keywords="pipedrive crm sales pipeline deals nova ai lite growth">
                 <span class="article-category">OPERATIONS • SALES PIPELINE</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-pipedrive-logo.webp" alt="Pipedrive Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-pipedrive-logo.webp" alt="Pipedrive Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Pipedrive: The Sales Pipeline Engine</h3>
                 </div>
-                <p>Activity-based selling scoreboards, rotten-deal alerts, and Nova AI meeting intelligence audited.</p>
+                <p>Activity-based selling boards, rotten-deal alerts, Nova meeting intelligence, and Lite-to-Ultimate pricing.</p>
                 <a href="/articles/business-operations/pipedrive-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="operations">
+            <article class="card article-card" data-silo="operations" data-keywords="monday monday.com project management work os gantt 3 seat minimum ai credits">
                 <span class="article-category">OPERATIONS • WORK OS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-monday-logo.webp" alt="Monday.com Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-monday-logo.webp" alt="Monday.com Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Monday.com: Visual Work Operating System</h3>
                 </div>
-                <p>Color-coded team accountability boards, automated handoffs, AI agents, and the 3-seat pricing rule.</p>
+                <p>Color-coded team accountability boards, automated handoffs, AI credit limits, and the 3-seat pricing rule.</p>
                 <a href="/articles/business-operations/monday-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="operations">
+            <article class="card article-card" data-silo="operations" data-keywords="clickup project productivity gantt docs core business max single seat">
                 <span class="article-category">OPERATIONS • PRODUCTIVITY</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-clickup-logo.webp" alt="ClickUp Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-clickup-logo.webp" alt="ClickUp Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">ClickUp: The All-in-One Work Engine</h3>
                 </div>
-                <p>Deep workspace hierarchies, real-time view morphing, ClickUp Brain, and single-seat economics.</p>
+                <p>Deep workspace hierarchies, real-time view morphing, bundled AI credits, and single-seat economics.</p>
                 <a href="/articles/business-operations/clickup-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="operations">
+            <article class="card article-card" data-silo="operations" data-keywords="xero accounting bookkeeping bank reconciliation jax ai cash flow south africa">
                 <span class="article-category">OPERATIONS • ACCOUNTING</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-xero-logo.webp" alt="Xero Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-xero-logo.webp" alt="Xero Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Xero: Cloud Financial Management</h3>
                 </div>
-                <p>Automated bank reconciliation feeds, JAX AI cash-flow forecasting, and unlimited user access.</p>
+                <p>Automated bank reconciliation feeds, JAX cash-flow insights, and unlimited user access.</p>
                 <a href="/articles/business-operations/xero-review.html">Read Lab Report →</a>
             </article>
 
             <!-- LEGAL & LOGISTICS -->
-            <article class="card article-card" data-silo="logistics-legal">
+            <article class="card article-card" data-silo="logistics-legal" data-keywords="clio legal law firm practice management iolta trust accounting soc 2 vlex">
                 <span class="article-category">LEGAL TECH • PRACTICE OS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-clio-logo.webp" alt="Clio Logo" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-clio-logo.webp" alt="Clio Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Clio: Intelligent Legal Work Platform</h3>
                 </div>
-                <p>Matter-centric workflows, IOLTA trust compliance, SOC 2 security, and Starter vs quote pricing.</p>
+                <p>Matter-centric workflows, IOLTA trust compliance, SOC 2 security, and Starter ($49) vs. quote pricing.</p>
                 <a href="/articles/legal-technology/clio-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="logistics-legal">
+            <article class="card article-card" data-silo="logistics-legal" data-keywords="route4me logistics fleet route optimization tms proof of delivery mileage">
                 <span class="article-category">LOGISTICS • FLEET ROUTING</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-route4me-logo.webp" alt="Route4Me Logo" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-route4me-logo.webp" alt="Route4Me Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Route4Me: Dynamic Route Optimization</h3>
                 </div>
-                <p>Multi-stop route optimization algorithms, proof of delivery, and 30% fleet mileage savings.</p>
+                <p>Multi-stop route optimization algorithms, proof of delivery, and 2026 fleet pricing audited.</p>
                 <a href="/articles/logistics-transport/route4me-review.html">Read Lab Report →</a>
             </article>
 
             <!-- E-COMMERCE & INFRASTRUCTURE -->
-            <article class="card article-card" data-silo="ecommerce">
+            <article class="card article-card" data-silo="ecommerce" data-keywords="shopify ecommerce store dropshipping grow plan card rates south africa">
                 <span class="article-category">E-COMMERCE • HOSTED SAAS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-shopify-logo.webp" alt="Shopify Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-shopify-logo.webp" alt="Shopify Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Shopify: The Engine of Modern Trade</h3>
                 </div>
-                <p>Winter '26 command architecture, dropshipping integrations, and true subscription vs transaction costs.</p>
+                <p>Winter '26 architecture, Basic and Grow card rates, $1/month trial rules, and country payment limits.</p>
                 <a href="/articles/ecommerce/shopify-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ecommerce">
+            <article class="card article-card" data-silo="ecommerce" data-keywords="woocommerce wordpress open source ecommerce store zero gateway fees">
                 <span class="article-category">E-COMMERCE • OPEN SOURCE</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-woocommerce-logo.webp" alt="WooCommerce Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-woocommerce-logo.webp" alt="WooCommerce Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">WooCommerce: Sovereign Open Trade</h3>
                 </div>
-                <p>Escaping platform rental fees with WordPress-native store ownership and zero penalty commissions.</p>
+                <p>Escaping platform rental fees with WordPress-native store ownership and zero gateway penalties.</p>
                 <a href="/articles/ecommerce/woocommerce-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ecommerce">
+            <article class="card article-card" data-silo="ecommerce" data-keywords="hostinger hosting woocommerce wordpress litespeed hpanel nvme renewals">
                 <span class="article-category">E-COMMERCE • CLOUD HOSTING</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-hostinger-logo.webp" alt="Hostinger Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-hostinger-logo.webp" alt="Hostinger Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Hostinger: WooCommerce Cloud Hosting</h3>
                 </div>
-                <p>LiteSpeed server speeds, custom hPanel setup, and 12-month vs 48-month bootstrap math.</p>
+                <p>LiteSpeed server speeds, custom hPanel setup, Business-tier staging, and real 2026 renewal math.</p>
                 <a href="/articles/ecommerce/hostinger-woocommerce-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ecommerce">
+            <article class="card article-card" data-silo="ecommerce" data-keywords="siteground managed wordpress hosting woocommerce google cloud growbig supercacher">
                 <span class="article-category">E-COMMERCE • MANAGED HOSTING</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-siteground-logo.webp" alt="SiteGround Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-siteground-logo.webp" alt="SiteGround Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">SiteGround: Managed Google Cloud Hosting</h3>
                 </div>
-                <p>Google Cloud infrastructure, Ultrafast PHP, SuperCacher speed tuning, and checkout reliability.</p>
+                <p>Google Cloud infrastructure, Ultrafast PHP, SuperCacher tuning, and GrowBig 3-year renewal math.</p>
                 <a href="/articles/ecommerce/siteground-woocommerce-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ecommerce">
+            <article class="card article-card" data-silo="ecommerce" data-keywords="elementor pro woocommerce builder wordpress design advanced solo">
                 <span class="article-category">E-COMMERCE • VISUAL DESIGN</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-elementor-logo.webp" alt="Elementor Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-elementor-logo.webp" alt="Elementor Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Elementor: Visual WooCommerce Builder</h3>
                 </div>
-                <p>Breaking out of rigid WordPress themes with Theme Builder, Free vs Pro limits, and zero-code layout control.</p>
+                <p>Theme Builder templates, Free vs. Essential vs. Advanced Solo ($84/yr) limits, and speed trade-offs.</p>
                 <a href="/articles/ecommerce/elementor-woocommerce-review.html">Read Lab Report →</a>
             </article>
 
             <!-- AI & AUTOMATION -->
-            <article class="card article-card" data-silo="ai">
-                <span class="article-category">AI & AUTOMATION • VISUAL</span>
+            <article class="card article-card" data-silo="ai" data-keywords="make make.com integromat automation workflow webhooks routers credits">
+                <span class="article-category">AI &amp; AUTOMATION • VISUAL</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-make-logo.webp" alt="Make.com Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-make-logo.webp" alt="Make.com Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Make.com: Visual Nervous System</h3>
                 </div>
-                <p>Visual scenario branching, webhook routing, trade automations, and high-volume operation pricing.</p>
+                <p>Visual scenario branching, webhook routing, 3,500+ integrations, and credit-based scaling.</p>
                 <a href="/articles/ai-productivity/make-automation-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ai">
-                <span class="article-category">AI & AUTOMATION • LINEAR</span>
+            <article class="card article-card" data-silo="ai" data-keywords="zapier automation workflows integrations zaps tasks webhooks ai">
+                <span class="article-category">AI &amp; AUTOMATION • LINEAR</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-zapier-logo.webp" alt="Zapier Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-zapier-logo.webp" alt="Zapier Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Zapier: Linear Automation Pioneer</h3>
                 </div>
-                <p>7,000+ app connectors, linear trigger-action setup speed, and honest task-counting math.</p>
+                <p>10,000+ app connectors, linear trigger-action setup speed, zero-task filters, and AI multipliers.</p>
                 <a href="/articles/ai-productivity/zapier-automation-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ai">
-                <span class="article-category">AI & AUTOMATION • AGENTS</span>
+            <article class="card article-card" data-silo="ai" data-keywords="autogpt agpt ai agent autonomous cloud self host credits">
+                <span class="article-category">AI &amp; AUTOMATION • AGENTS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-autogpt-logo.webp" alt="AutoGPT Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-autogpt-logo.webp" alt="AutoGPT Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">AutoGPT: Autonomous Goal Engine</h3>
                 </div>
-                <p>Recursive agent loops, digital expert marketplaces, token cost risks, and Pro Cloud economics.</p>
+                <p>Autopilot loops, specialist templates, token cost risks, and agpt.co Cloud Pro economics.</p>
                 <a href="/articles/ai-productivity/autogpt-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="ai">
-                <span class="article-category">AI & AUTOMATION • CODING</span>
+            <article class="card article-card" data-silo="ai" data-keywords="devin cognition ai coding software engineer github pull request acu">
+                <span class="article-category">AI &amp; AUTOMATION • CODING</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-devin-logo.webp" alt="Devin AI Logo" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-devin-logo.webp" alt="Devin AI Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">Devin: Autonomous Software Engineer</h3>
                 </div>
-                <p>Tri-tool sandboxed engineering, SWE-bench verification, Sentry bug triage, and $20 Pro tier access.</p>
+                <p>Tri-tool sandboxed engineering, SWE-bench results, Sentry bug triage, and $20 Core ACU billing.</p>
                 <a href="/articles/ai-productivity/devin-review.html">Read Lab Report →</a>
             </article>
 
             <!-- MARKETING, SALES & GROWTH -->
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="buffer social media scheduling queue open startup per channel">
                 <span class="article-category">MARKETING • SOCIAL</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-buffer-logo.webp" alt="Buffer Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-buffer-logo.webp" alt="Buffer Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Buffer: Calmer Social Media Engine</h3>
                 </div>
                 <p>Queue-based weekly batching, open salary transparency, and $5 per channel pricing economics.</p>
                 <a href="/articles/marketing-sales-growth/buffer-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="hootsuite social listening sentiment radar wisdom ai approvals enterprise">
                 <span class="article-category">MARKETING • SOCIAL RADAR</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-hootsuite-logo.webp" alt="Hootsuite Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-hootsuite-logo.webp" alt="Hootsuite Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">Hootsuite: Enterprise Control Tower</h3>
                 </div>
-                <p>Real-time listening streams, sentiment tracking, Wisdom AI risk checks, and seat pricing audited.</p>
+                <p>Parallel listening streams, Lumen sentiment tracking, Wisdom AI risk checks, and $99 to $399 seats.</p>
                 <a href="/articles/marketing-sales-growth/hootsuite-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="mailerlite email marketing automation newsletter deliverability spf dkim digital products">
                 <span class="article-category">MARKETING • EMAIL</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-mailerlite-logo.webp" alt="MailerLite Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-mailerlite-logo.webp" alt="MailerLite Logo" width="32" height="28" style="width: 32px; height: auto; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">MailerLite: Sovereign Email Engine</h3>
                 </div>
-                <p>Clean visual automations, SPF/DKIM/DMARC deliverability physics, and digital product checkout.</p>
+                <p>Clean visual automations, SPF/DKIM/DMARC deliverability, and 0%-fee digital product sales.</p>
                 <a href="/articles/marketing-sales-growth/mailerlite-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="brevo sendinblue transactional smtp email sms whatsapp crm">
                 <span class="article-category">MARKETING • LIFECYCLE</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-brevo-logo.webp" alt="Brevo Logo" style="width: 32px; height: 32px; object-fit: contain;">
-                    <h3 style="margin-bottom: 0;">Brevo: Transactional & SMS Engine</h3>
+                    <img src="/images/business-lens-lab-brevo-logo.webp" alt="Brevo Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain;">
+                    <h3 style="margin-bottom: 0;">Brevo: Transactional &amp; SMS Engine</h3>
                 </div>
-                <p>Sub-second SMTP order receipts, WhatsApp API, SMS cart recovery, and free unlimited contacts.</p>
+                <p>Transactional SMTP relays, WhatsApp API, SMS cart recovery, and 2026 volume-based contact caps.</p>
                 <a href="/articles/marketing-sales-growth/brevo-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="gohighlevel highlevel crm agency sms missed call text back funnels">
                 <span class="article-category">MARKETING • REVENUE OS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-gohighlevel-logo.webp" alt="GoHighLevel Logo" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+                    <img src="/images/business-lens-lab-gohighlevel-logo.webp" alt="GoHighLevel Logo" width="32" height="32" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
                     <h3 style="margin-bottom: 0;">GoHighLevel: All-in-One Revenue Engine</h3>
                 </div>
-                <p>Consolidating 15 disconnected tools into $97/mo with automated missed-call text-back and 2-way SMS.</p>
+                <p>Consolidating CRM, funnels, 2-way SMS, and missed-call text-back from $97/mo plus Agency Wallet.</p>
                 <a href="/articles/marketing-sales-growth/gohighlevel-review.html">Read Lab Report →</a>
             </article>
 
-            <article class="card article-card" data-silo="marketing">
+            <article class="card article-card" data-silo="marketing" data-keywords="clickfunnels sales funnels order bumps upsells courses launch scale">
                 <span class="article-category">MARKETING • FUNNELS</span>
                 <div style="display: flex; align-items: center; gap: 12px; margin: 12px 0 10px;">
-                    <img src="/images/business-lens-lab-clickfunnels-logo.webp" alt="ClickFunnels Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <img src="/images/business-lens-lab-clickfunnels-logo.webp" alt="ClickFunnels Logo" width="32" height="26" style="width: 32px; height: auto; object-fit: contain;">
                     <h3 style="margin-bottom: 0;">ClickFunnels: Sales Funnel Engine</h3>
                 </div>
-                <p>Order form bumps, one-click upsells, Average Order Value math, and ClickFunnels 2.0 audited.</p>
+                <p>Order form bumps, one-click upsells, Average Order Value math, and 2026 Launch/Scale tiers audited.</p>
                 <a href="/articles/marketing-sales-growth/clickfunnels-review.html">Read Lab Report →</a>
             </article>
 
@@ -469,11 +576,11 @@
             <a href="/privacy.html" style="color: rgba(255,255,255,0.5); margin: 0 15px; font-size: 0.8rem; text-decoration: none;">Privacy Policy</a>
             <a href="/affiliate-disclosure.html" style="color: rgba(255,255,255,0.5); margin: 0 15px; font-size: 0.8rem; text-decoration: none;">Affiliate Disclosure</a>
         </div>
-        <p class="copyright" style="opacity: 0.4; font-size: 0.75rem;">© 2026 Business Lens Lab. All rights reserved.</p>
+        <p class="copyright">© 2026 Business Lens Lab. All rights reserved.</p>
     </div>
 </footer>
 
-<script src="/js/script.js?v=3.0"></script>
+<script src="/js/script.js?v=3.1"></script>
 
 </body>
 </html>
