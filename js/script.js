@@ -41,12 +41,12 @@ document.addEventListener("DOMContentLoaded", () => {
     ========================================== */
     const filterButtons = document.querySelectorAll("[data-filter]");
     const filterableCards = document.querySelectorAll("[data-silo]");
+    const searchForm = document.getElementById("library-search-form");
     const searchInput = document.getElementById("library-search");
     const searchClear = document.getElementById("library-search-clear");
     const searchStatus = document.getElementById("library-search-status");
     const emptyState = document.getElementById("library-empty-state");
     const resetBtn = document.getElementById("library-reset-btn");
-    const searchForm = document.getElementById("library-search-form");
 
     if (filterableCards.length) {
         let activeFilter = "all";
@@ -72,27 +72,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (isMatch) {
                     card.classList.add("visible");
                     visibleCount++;
-
-                if (searchForm && searchInput) {
-            searchForm.addEventListener("submit", (e) => {
-                e.preventDefault();
-                searchQuery = searchInput.value;
-                applyArchiveFilters();
-                if (searchStatus) {
-                    searchStatus.scrollIntoView({ behavior: "smooth", block: "center" });
                 }
             });
-        }
-
-           if (searchInput) {
-            const syncSearch = () => {
-                searchQuery = searchInput.value;
-                applyArchiveFilters();
-            };
-            searchInput.addEventListener("input", syncSearch);
-            searchInput.addEventListener("search", syncSearch);
-            searchInput.addEventListener("change", syncSearch);
-        }
 
             if (searchClear) {
                 searchClear.classList.toggle("visible", normalizedQuery.length > 0);
@@ -126,11 +107,25 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
 
-        if (searchInput) {
-            searchInput.addEventListener("input", () => {
+        if (searchForm && searchInput) {
+            searchForm.addEventListener("submit", (e) => {
+                e.preventDefault();
                 searchQuery = searchInput.value;
                 applyArchiveFilters();
+                if (searchStatus) {
+                    searchStatus.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
             });
+        }
+
+        if (searchInput) {
+            const syncSearch = () => {
+                searchQuery = searchInput.value;
+                applyArchiveFilters();
+            };
+            searchInput.addEventListener("input", syncSearch);
+            searchInput.addEventListener("search", syncSearch);
+            searchInput.addEventListener("change", syncSearch);
         }
 
         if (searchClear) {
@@ -160,7 +155,6 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
 
-        // Support optional ?q= query string deep links
         const urlParams = new URLSearchParams(window.location.search);
         const initialQuery = urlParams.get("q");
         if (initialQuery && searchInput) {
