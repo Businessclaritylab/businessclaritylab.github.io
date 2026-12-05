@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="canonical" href="https://businesslenslab.com/articles.html">
-    <link rel="stylesheet" href="/css/style.css?v=3.0">
+    <link rel="stylesheet" href="/css/style.css?v=3.2">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Business Lens Lab">
@@ -254,16 +254,20 @@
 
         <div class="library-search-box">
             <label for="library-search" class="library-search-label">Search Reports &amp; Software</label>
-            <div class="library-search-input-wrap">
-                <input
-                    type="search"
-                    id="library-search"
-                    class="library-search-input"
-                    placeholder="Type a system, category, or topic (e.g. HubSpot, Shopify, CRM, accounting, SMS, AI)..."
-                    autocomplete="off"
-                >
-                <button type="button" id="library-search-clear" class="library-search-clear" aria-label="Clear search">×</button>
-            </div>
+            <form id="library-search-form" class="library-search-form" role="search">
+                <div class="library-search-input-wrap">
+                    <input
+                        type="search"
+                        id="library-search"
+                        class="library-search-input"
+                        placeholder="Type a system, category, or topic (e.g. HubSpot, Shopify, CRM, accounting, SMS, AI)..."
+                        autocomplete="off"
+                    >
+                    <button type="button" id="library-search-clear" class="library-search-clear" aria-label="Clear search">×</button>
+                </div>
+                <button type="submit" class="btn btn-primary" style="padding: 14px 24px;">Search</button>
+            </form>
+        </div>
         </div>
 
         <div class="filter-pills" role="group" aria-label="Filter Lab Reports by Silo">
@@ -580,7 +584,7 @@
     </div>
 </footer>
 
-<script src="/js/script.js?v=3.1"></script>
+<script src="/js/script.js?v=3.2"></script>
 
 </body>
 </html>
