@@ -20,19 +20,21 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="canonical" href="https://businesslenslab.com/contact.html">
-    <link rel="stylesheet" href="/css/style.css?v=3.0">
+    <link rel="stylesheet" href="/css/style.css?v=3.2">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Business Lens Lab">
-    <meta property="og:title" content="Contact Business Lens Lab | Partnerships & Research Requests">
+    <meta property="og:title" content="Contact Business Lens Lab | Partnerships &amp; Research Requests">
     <meta property="og:description" content="Reach Business Lens Lab for software audit requests, editorial corrections, or SaaS affiliate partnerships.">
     <meta property="og:url" content="https://businesslenslab.com/contact.html">
     <meta property="og:image" content="https://businesslenslab.com/images/business-lens-lab-logo.png">
+    <meta property="og:image:alt" content="Business Lens Lab logo">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Contact Business Lens Lab | Partnerships & Research Requests">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact Business Lens Lab | Partnerships &amp; Research Requests">
     <meta name="twitter:description" content="Reach Business Lens Lab for software audit requests, editorial corrections, or SaaS affiliate partnerships.">
     <meta name="twitter:image" content="https://businesslenslab.com/images/business-lens-lab-logo.png">
+    <meta name="twitter:image:alt" content="Business Lens Lab logo">
 
     <script type="application/ld+json">
     {
@@ -40,9 +42,15 @@
       "@graph": [
         {
           "@type": "ContactPage",
+          "inLanguage": "en",
           "name": "Contact Business Lens Lab",
           "url": "https://businesslenslab.com/contact.html",
-          "description": "Direct inquiry page for general questions, feedback, research requests, and SaaS partnership discussions."
+          "description": "Direct inquiry page for general questions, feedback, research requests, and SaaS partnership discussions.",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Business Lens Lab",
+            "url": "https://businesslenslab.com/"
+          }
         },
         {
           "@type": "BreadcrumbList",
@@ -54,6 +62,86 @@
       ]
     }
     </script>
+
+    <style>
+        .contact-status {
+            display: none;
+            margin-top: 8px;
+            padding: 12px 16px;
+            border-radius: var(--radius-sharp);
+            font-size: 0.92rem;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+        .contact-status.is-visible {
+            display: block;
+        }
+        .contact-status.is-success {
+            background: rgba(46, 175, 125, 0.12);
+            border: 1px solid var(--emerald);
+            color: var(--primary);
+        }
+        .contact-status.is-error {
+            background: rgba(198, 40, 40, 0.08);
+            border: 1px solid #c62828;
+            color: #8b0000;
+        }
+        .contact-form .btn[disabled] {
+            opacity: 0.72;
+            cursor: wait;
+            transform: none;
+        }
+        .bll-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(1, 29, 33, 0.72);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+        .bll-modal-backdrop.is-open {
+            display: flex;
+        }
+        .bll-modal-card {
+            width: min(440px, 100%);
+            background: linear-gradient(160deg, #ffffff 0%, #f4fdfd 100%);
+            border: 1px solid rgba(63, 208, 201, 0.55);
+            border-top: 4px solid var(--emerald);
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            text-align: center;
+            box-shadow: 0 24px 60px rgba(1, 29, 33, 0.35), 0 0 32px rgba(63, 208, 201, 0.25);
+        }
+        .bll-modal-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 16px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--secondary), var(--emerald));
+            color: #ffffff;
+            font-size: 1.55rem;
+            font-weight: 800;
+            box-shadow: 0 8px 22px rgba(46, 175, 125, 0.30);
+        }
+        .bll-modal-card h3 {
+            color: var(--primary);
+            font-size: 1.45rem;
+            margin-bottom: 10px;
+        }
+        .bll-modal-card p {
+            color: var(--text-light);
+            font-size: 0.96rem;
+            line-height: 1.65;
+            margin-bottom: 24px;
+        }
+    </style>
 </head>
 
 <body>
@@ -111,16 +199,18 @@
                 </p>
                 <ul class="editorial-rule-list">
                     <li><strong>Research Requests:</strong> Suggest a software tool or head-to-head comparison for investigation.</li>
-                    <li><strong>Pricing & Fact Corrections:</strong> Flag vendor tier changes so our 2026 cost audits stay accurate.</li>
-                    <li><strong>Affiliate & Partner Verification:</strong> Direct verification for SaaS partner managers reviewing our publications.</li>
-                    <li><strong>General Questions:</strong> Clarifications on any Lab Report or upcoming $9 Field Manual.</li>
+                    <li><strong>Pricing &amp; Fact Corrections:</strong> Flag vendor tier changes so our 2026 cost audits stay accurate.</li>
+                    <li><strong>Affiliate &amp; Partner Verification:</strong> Direct verification for SaaS partner managers reviewing our publications.</li>
+                    <li><strong>General Questions:</strong> Clarifications on any Lab Report or standalone digital tools on our Resources page.</li>
                 </ul>
             </div>
 
             <div class="contact-form-wrapper" style="margin-top: 0;">
-                <form class="contact-form" action="https://formsubmit.co/hello.businessclaritylab@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" value="New Business Lens Lab Inquiry">
-                    <input type="hidden" name="_captcha" value="true">
+                <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Replace PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE with your free key from https://web3forms.com -->
+                    <input type="hidden" name="access_key" id="web3forms-key" value="13bbfaf2-de3f-40a6-891e-3e0dbd562f34">
+                    <input type="hidden" name="from_name" value="Business Lens Lab Contact Form">
+                    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true">
 
                     <div class="form-group">
                         <label for="name">Your Name</label>
@@ -142,13 +232,23 @@
                         <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
                     </div>
 
-                    <button type="submit" class="btn btn-primary">Send Message →</button>
+                    <button type="submit" id="contact-submit-btn" class="btn btn-primary">Send Message →</button>
+                    <div id="contact-status" class="contact-status" role="status" aria-live="polite"></div>
                 </form>
             </div>
         </div>
     </section>
 
 </main>
+
+<div id="contact-modal" class="bll-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" aria-hidden="true">
+    <div class="bll-modal-card">
+        <div class="bll-modal-icon" aria-hidden="true">&#10003;</div>
+        <h3 id="contact-modal-title">Message Sent</h3>
+        <p>Thank you for reaching out to Business Lens Lab. Your inquiry has been sent to our editorial desk, and we will reply to your email shortly.</p>
+        <button type="button" id="contact-modal-close" class="btn btn-primary">OK, Close</button>
+    </div>
+</div>
 
 <footer>
     <div class="footer-content container">
@@ -158,11 +258,107 @@
             <a href="/privacy.html" style="color: rgba(255,255,255,0.5); margin: 0 15px; font-size: 0.8rem; text-decoration: none;">Privacy Policy</a>
             <a href="/affiliate-disclosure.html" style="color: rgba(255,255,255,0.5); margin: 0 15px; font-size: 0.8rem; text-decoration: none;">Affiliate Disclosure</a>
         </div>
-        <p class="copyright" style="opacity: 0.4; font-size: 0.75rem;">© 2026 Business Lens Lab. All rights reserved.</p>
+        <p class="copyright">© 2026 Business Lens Lab. All rights reserved.</p>
     </div>
 </footer>
 
-<script src="/js/script.js?v=3.0"></script>
+<script src="/js/script.js?v=3.2"></script>
+<script>
+(function () {
+    const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('contact-submit-btn');
+    const statusBox = document.getElementById('contact-status');
+    const keyInput = document.getElementById('web3forms-key');
+    const modal = document.getElementById('contact-modal');
+    const modalClose = document.getElementById('contact-modal-close');
+
+    if (!form || !submitBtn || !statusBox) return;
+
+    function openModal() {
+        if (!modal) return;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        if (modalClose) modalClose.focus();
+    }
+
+    function closeModal() {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+    }
+
+    if (modalClose) {
+        modalClose.addEventListener('click', closeModal);
+    }
+
+    if (modal) {
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeModal();
+        });
+    }
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+            closeModal();
+        }
+    });
+
+    function showStatus(message, isError) {
+        statusBox.textContent = message;
+        statusBox.className = 'contact-status is-visible ' + (isError ? 'is-error' : 'is-success');
+    }
+
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const accessKey = keyInput ? keyInput.value.trim() : '';
+        if (!accessKey || accessKey === '13bbfaf2-de3f-40a6-891e-3e0dbd562f34') {
+            showStatus('Setup incomplete: paste your free Web3Forms Access Key into contact.html before testing.', true);
+            return;
+        }
+
+        const originalLabel = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+        statusBox.className = 'contact-status';
+        statusBox.textContent = '';
+
+        const controller = new AbortController();
+        const timeoutId = setTimeout(function () { controller.abort(); }, 12000);
+
+        try {
+            const formData = new FormData(form);
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Accept': 'application/json' },
+                body: formData,
+                signal: controller.signal
+            });
+
+            const data = await response.json();
+
+            if (response.ok && data && data.success) {
+                form.reset();
+                showStatus('Message sent successfully. Thank you for contacting Business Lens Lab.', false);
+                openModal();
+            } else {
+                const errMsg = (data && data.message) ? data.message : 'Unable to send your message right now. Please try again.';
+                showStatus(errMsg, true);
+            }
+        } catch (err) {
+            if (err && err.name === 'AbortError') {
+                showStatus('The request timed out. Please check your connection and try again.', true);
+            } else {
+                showStatus('Network error while sending your message. Please try again in a moment.', true);
+            }
+        } finally {
+            clearTimeout(timeoutId);
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalLabel;
+        }
+    });
+})();
+</script>
 
 </body>
 </html>
