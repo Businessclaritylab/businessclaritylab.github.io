@@ -207,7 +207,6 @@
 
             <div class="contact-form-wrapper" style="margin-top: 0;">
                 <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-                    <!-- Replace PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE with your free key from https://web3forms.com -->
                     <input type="hidden" name="access_key" id="web3forms-key" value="13bbfaf2-de3f-40a6-891e-3e0dbd562f34">
                     <input type="hidden" name="from_name" value="Business Lens Lab Contact Form">
                     <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true">
@@ -312,8 +311,8 @@
         e.preventDefault();
 
         const accessKey = keyInput ? keyInput.value.trim() : '';
-        if (!accessKey || accessKey === '13bbfaf2-de3f-40a6-891e-3e0dbd562f34') {
-            showStatus('Setup incomplete: paste your free Web3Forms Access Key into contact.html before testing.', true);
+        if (!accessKey) {
+            showStatus('Contact form configuration error: missing Web3Forms Access Key.', true);
             return;
         }
 
